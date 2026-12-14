@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 880 430" role="img" aria-label="产品在两个维度上的分布：预制界面的一行，宿主定义一列是飞书、钉钉等卡片模板，服务方定义一列是 ChatGPT Apps 和 Claude 中的 MCP Apps，都已上线；组装一行，钉钉 JSON 构建卡片和 Gemini Enterprise 在宿主侧已支持，但尚无产品写明提问时组装，Alation（beta）事先组装；代码生成只能在沙箱中运行，产品都在厂商自家，宿主和服务方是同一家" style="max-width:880px">
+<title>产品在两个维度上的分布：界面结构由谁决定 × 组件和渲染归谁</title>
+<style>text{font-family:-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Noto Sans SC', sans-serif;}</style>
+<rect x="0" y="0" width="880" height="430" rx="14" fill="#111827"/>
+<text x="40" y="36" fill="#e5e7eb" font-size="15" font-weight="bold">产品在两个维度上的分布</text>
+<text x="40" y="58" fill="#9ca3af" font-size="12">行：界面结构由谁决定；列：组件和渲染归谁</text>
+
+<text x="404" y="88" fill="#93c5fd" font-size="13" font-weight="bold" text-anchor="middle">宿主定义：用宿主的组件渲染</text>
+<text x="694" y="88" fill="#fca5a5" font-size="13" font-weight="bold" text-anchor="middle">服务方定义：服务方自带界面，放进沙箱</text>
+
+<text x="44" y="138" fill="#e5e7eb" font-size="13" font-weight="bold">预制（事先做好）</text>
+<text x="44" y="158" fill="#9ca3af" font-size="11">模型填数据</text>
+<text x="44" y="176" fill="#fbbf24" font-size="11">已上线的最多</text>
+<rect x="262" y="104" width="284" height="86" rx="6" fill="#e3f2fd" stroke="#1565c0"/>
+<text x="276" y="128" fill="#0d47a1" font-size="12">飞书、钉钉、企业微信、扣子的卡片模板</text>
+<text x="276" y="150" fill="#0d47a1" font-size="12">已在各自客户端中使用（出处见 3.3 节）</text>
+<text x="276" y="172" fill="#374151" font-size="11">第三方接入时用宿主的组件</text>
+<rect x="556" y="104" width="284" height="86" rx="6" fill="#ffebee" stroke="#c62828"/>
+<text x="570" y="128" fill="#b71c1c" font-size="12">ChatGPT Apps</text>
+<text x="570" y="150" fill="#b71c1c" font-size="12">Claude 中的 MCP Apps</text>
+<text x="570" y="172" fill="#374151" font-size="11">界面事先声明，渲染前可审查</text>
+
+<text x="44" y="230" fill="#e5e7eb" font-size="13" font-weight="bold">模型从组件中组装</text>
+<text x="44" y="250" fill="#9ca3af" font-size="11">宿主已支持，尚无产品写明提问时组装</text>
+<rect x="262" y="200" width="284" height="86" rx="6" fill="#e3f2fd" stroke="#1565c0"/>
+<text x="276" y="224" fill="#0d47a1" font-size="12">钉钉 JSON 构建卡片（客户端 8.5.10 起）</text>
+<text x="276" y="246" fill="#0d47a1" font-size="12">Gemini Enterprise（Agent 已能用 A2UI）</text>
+<text x="276" y="268" fill="#374151" font-size="11">AGenUI、qw-ui 等开源库；发送前校验</text>
+<rect x="556" y="200" width="284" height="86" rx="6" fill="#ffebee" stroke="#c62828"/>
+<text x="570" y="224" fill="#b71c1c" font-size="12">Alation 的 feed（beta）</text>
+<text x="570" y="246" fill="#374151" font-size="11">A2UI 放在自己的 MCP App 里渲染，</text>
+<text x="570" y="264" fill="#374151" font-size="11">Agent 事先组装好保存，展示时不变</text>
+
+<text x="44" y="326" fill="#e5e7eb" font-size="13" font-weight="bold">代码生成（模型现场写代码）</text>
+<text x="44" y="346" fill="#9ca3af" font-size="11">只能在沙箱中运行</text>
+<rect x="262" y="296" width="284" height="86" rx="6" fill="#1f2937" stroke="#4b5563" stroke-dasharray="4 3"/>
+<text x="404" y="336" fill="#9ca3af" font-size="12" text-anchor="middle">无此组合：现场写的代码只能放进沙箱</text>
+<rect x="556" y="296" width="284" height="86" rx="6" fill="#fff3e0" stroke="#e65100"/>
+<text x="570" y="316" fill="#bf360c" font-size="12">Google 搜索 AI Mode</text>
+<text x="570" y="334" fill="#bf360c" font-size="12">Gemini 应用的 dynamic view</text>
+<text x="570" y="352" fill="#bf360c" font-size="12">v0、Claude Artifacts、Perplexity Labs</text>
+<text x="570" y="370" fill="#374151" font-size="11">宿主和服务方同属一家</text>
+
+<text x="40" y="408" fill="#9ca3af" font-size="11">归类按第三章的产品清单。Gemini Notebook 是 Google 自家页面，但用 A2UI 卡片（宿主定义），卡片结构是否由模型组装未公开</text>
+</svg>

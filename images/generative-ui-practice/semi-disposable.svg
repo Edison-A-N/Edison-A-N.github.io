@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 880 320" role="img" aria-label="Nielsen 的半一次性界面：导航、身份、撤销、安全和关键工作流保持固定位置；局部面板、解释、可视化和特定任务的控件按需生成。分界标准是高频操作固定，偶尔出现、跟上下文相关的任务按需生成" style="max-width:880px">
+<title>Nielsen 的半一次性界面：高频操作位置固定，偶尔出现、跟上下文相关的任务按需生成</title>
+<style>text{font-family:-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Noto Sans SC', sans-serif;}</style>
+<rect x="0" y="0" width="880" height="320" rx="14" fill="#111827"/>
+<text x="40" y="38" fill="#e5e7eb" font-size="15" font-weight="bold">Nielsen 的「半一次性界面」</text>
+<rect x="40" y="60" width="500" height="236" rx="8" fill="none" stroke="#6b7280" stroke-width="1.5"/>
+<rect x="40" y="60" width="500" height="40" rx="8" fill="#e3f2fd" stroke="#1565c0" stroke-width="1.5"/>
+<text x="290" y="85" fill="#0d47a1" font-size="13" text-anchor="middle" font-weight="bold">导航 · 身份 · 撤销 · 安全</text>
+<rect x="40" y="100" width="120" height="196" fill="#e3f2fd" stroke="#1565c0" stroke-width="1.5"/>
+<text x="100" y="190" fill="#0d47a1" font-size="13" text-anchor="middle" font-weight="bold">关键</text>
+<text x="100" y="210" fill="#0d47a1" font-size="13" text-anchor="middle" font-weight="bold">工作流</text>
+<rect x="176" y="116" width="168" height="76" rx="6" fill="#ffebee" stroke="#c62828" stroke-width="1.5" stroke-dasharray="5 3"/>
+<text x="260" y="159" fill="#b71c1c" font-size="13" text-anchor="middle" font-weight="bold">局部面板</text>
+<rect x="356" y="116" width="168" height="76" rx="6" fill="#ffebee" stroke="#c62828" stroke-width="1.5" stroke-dasharray="5 3"/>
+<text x="440" y="159" fill="#b71c1c" font-size="13" text-anchor="middle" font-weight="bold">可视化</text>
+<rect x="176" y="204" width="168" height="76" rx="6" fill="#ffebee" stroke="#c62828" stroke-width="1.5" stroke-dasharray="5 3"/>
+<text x="260" y="247" fill="#b71c1c" font-size="13" text-anchor="middle" font-weight="bold">解释</text>
+<rect x="356" y="204" width="168" height="76" rx="6" fill="#ffebee" stroke="#c62828" stroke-width="1.5" stroke-dasharray="5 3"/>
+<text x="440" y="247" fill="#b71c1c" font-size="13" text-anchor="middle" font-weight="bold">特定任务的控件</text>
+<rect x="580" y="84" width="22" height="22" rx="4" fill="#e3f2fd" stroke="#1565c0" stroke-width="1.5"/>
+<text x="614" y="100" fill="#e5e7eb" font-size="13" font-weight="bold">位置固定</text>
+<text x="614" y="122" fill="#9ca3af" font-size="12">高频操作，熟练用户靠肌肉记忆</text>
+<rect x="580" y="164" width="22" height="22" rx="4" fill="#ffebee" stroke="#c62828" stroke-width="1.5" stroke-dasharray="4 2"/>
+<text x="614" y="180" fill="#e5e7eb" font-size="13" font-weight="bold">按需生成</text>
+<text x="614" y="202" fill="#9ca3af" font-size="12">偶尔出现、跟上下文相关的任务</text>
+<text x="580" y="276" fill="#9ca3af" font-size="12">这是 Nielsen 的判断，没有给统计数据</text>
+</svg>

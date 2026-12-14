@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 880 420" role="img" aria-label="几项研究里生成界面的偏好：Google 论文用 LMArena 提示、评审看缓存结果，82.8% 选生成的界面、13.9% 选 Markdown；Stanford 主实验用研究者以 Claude 3.7 生成的 100 条提问，84% 判生成的界面更好、12% 判 Claude 3.7 文字回答更好；Stanford 补充研究用 76 名用户自己的 380 条提问、两种界面都改用 Gemini-2.5-flash，50.8% 对 41.1%；Mercedes-Benz 座舱研究里，模型从固定组件中组装的界面和预设布局在 100 分偏好分配上平均 48.7 对 51.3。几项研究的设计不同，差别不能只归到一个原因" style="max-width:880px">
+<title>几项研究里生成界面的偏好优势差别很大：对比纯文字、不计等待时间时优势明显；换了提问来源、生成模型和评判者后优势缩小，对比预设布局时基本打平</title>
+<style>text{font-family:-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Noto Sans SC', sans-serif;}</style>
+<rect x="0" y="0" width="880" height="420" rx="14" fill="#111827"/>
+<text x="40" y="38" fill="#e5e7eb" font-size="15" font-weight="bold">生成界面的偏好优势，随研究条件差别很大</text>
+<rect x="40" y="56" width="14" height="14" fill="#1e88e5"/><text x="60" y="68" fill="#e5e7eb" font-size="12">偏向生成界面</text>
+<rect x="160" y="56" width="14" height="14" fill="#6b7280"/><text x="180" y="68" fill="#e5e7eb" font-size="12">打平或原文未说明</text>
+<rect x="310" y="56" width="14" height="14" fill="#e57373"/><text x="330" y="68" fill="#e5e7eb" font-size="12">偏向对照方案</text>
+<text x="40" y="104" fill="#e5e7eb" font-size="13">Google，LMArena 提示</text>
+<text x="40" y="122" fill="#9ca3af" font-size="11">对照 Markdown；看缓存结果，不计等待</text>
+<rect x="320" y="94" width="414" height="28" fill="#1e88e5"/>
+<rect x="734" y="94" width="16.5" height="28" fill="#6b7280"/>
+<rect x="750.5" y="94" width="69.5" height="28" fill="#e57373"/>
+<text x="330" y="113" fill="#ffffff" font-size="12" font-weight="bold">82.8%</text>
+<text x="812" y="113" fill="#111827" font-size="12" text-anchor="end" font-weight="bold">13.9%</text>
+<text x="40" y="174" fill="#e5e7eb" font-size="13">Stanford 主实验</text>
+<text x="40" y="192" fill="#9ca3af" font-size="11">对照 Claude 3.7 文字；研究者生成的 100 条提问</text>
+<rect x="320" y="164" width="420" height="28" fill="#1e88e5"/>
+<rect x="740" y="164" width="20" height="28" fill="#6b7280"/>
+<rect x="760" y="164" width="60" height="28" fill="#e57373"/>
+<text x="330" y="183" fill="#ffffff" font-size="12" font-weight="bold">84%</text>
+<text x="812" y="183" fill="#111827" font-size="12" text-anchor="end" font-weight="bold">12%</text>
+<text x="40" y="244" fill="#e5e7eb" font-size="13">Stanford 补充研究</text>
+<text x="40" y="262" fill="#9ca3af" font-size="11">76 人自己的 380 条提问；改用 Gemini-2.5-flash</text>
+<rect x="320" y="234" width="254" height="28" fill="#1e88e5"/>
+<rect x="574" y="234" width="41" height="28" fill="#6b7280"/>
+<rect x="615" y="234" width="205" height="28" fill="#e57373"/>
+<text x="330" y="253" fill="#ffffff" font-size="12" font-weight="bold">50.8%</text>
+<text x="812" y="253" fill="#111827" font-size="12" text-anchor="end" font-weight="bold">41.1%</text>
+<text x="40" y="314" fill="#e5e7eb" font-size="13">座舱研究，模型从固定组件中组装</text>
+<text x="40" y="332" fill="#9ca3af" font-size="11">对照预设布局；30 人，100 分分配的平均分</text>
+<rect x="320" y="304" width="243.5" height="28" fill="#1e88e5"/>
+<rect x="563.5" y="304" width="256.5" height="28" fill="#e57373"/>
+<text x="330" y="323" fill="#ffffff" font-size="12" font-weight="bold">48.7 分</text>
+<text x="812" y="323" fill="#111827" font-size="12" text-anchor="end" font-weight="bold">51.3 分</text>
+<text x="40" y="374" fill="#9ca3af" font-size="12">前三行是判哪方更好的比例，座舱一行是平均分。几项研究同时换了提问来源、模型、对照方案，差别不能只归到一个原因</text>
+<text x="40" y="396" fill="#9ca3af" font-size="12">都是单次实验；没有研究测过长期反复使用的效果</text>
+</svg>
